@@ -1,0 +1,105 @@
+/* 思维导图中文版视觉主题：现代简约风（2025-2026）
+   暖纸白底 + 墨色文字 + 松绿点缀，系统中文黑体，手机优先。
+   仅覆盖 ElementUI 与应用外壳样式，不改动导图画布本身。 */
+
+:root {
+  --cn-bg: #fafaf7;
+  --cn-ink: #1b1b18;
+  --cn-muted: #6b6b66;
+  --cn-accent: #2e6b4f;
+  --cn-accent-soft: #eef4ef;
+  --cn-card: #ffffff;
+  --cn-border: rgba(0, 0, 0, 0.08);
+  --cn-radius: 12px;
+}
+
+#app {
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+  color: var(--cn-ink);
+  background: var(--cn-bg);
+}
+
+/* ElementUI 主色改为松绿，圆角加大 */
+.el-button--primary {
+  background-color: var(--cn-accent);
+  border-color: var(--cn-accent);
+}
+.el-button--primary:hover,
+.el-button--primary:focus {
+  background-color: #3a7d5f;
+  border-color: #3a7d5f;
+}
+.el-button,
+.el-input__inner,
+.el-textarea__inner,
+.el-select .el-input__inner,
+.el-dialog,
+.el-message-box,
+.el-popover,
+.el-dropdown-menu {
+  border-radius: 10px;
+}
+.el-button--text {
+  color: var(--cn-accent);
+}
+.el-switch.is-checked .el-switch__core {
+  border-color: var(--cn-accent);
+  background-color: var(--cn-accent);
+}
+.el-radio__input.is-checked .el-radio__inner {
+  border-color: var(--cn-accent);
+  background: var(--cn-accent);
+}
+.el-radio__input.is-checked + .el-radio__label {
+  color: var(--cn-accent);
+}
+.el-checkbox__input.is-checked .el-checkbox__inner,
+.el-checkbox__input.is-indeterminate .el-checkbox__inner {
+  background-color: var(--cn-accent);
+  border-color: var(--cn-accent);
+}
+.el-checkbox__input.is-checked + .el-checkbox__label {
+  color: var(--cn-accent);
+}
+.el-slider__bar {
+  background-color: var(--cn-accent);
+}
+.el-slider__button {
+  border-color: var(--cn-accent);
+}
+.el-tabs__active-bar {
+  background-color: var(--cn-accent);
+}
+.el-tabs__item.is-active,
+.el-tabs__item:hover {
+  color: var(--cn-accent);
+}
+.el-dialog__header {
+  padding-bottom: 8px;
+}
+.el-dialog__title {
+  font-weight: 600;
+  color: var(--cn-ink);
+}
+.el-message-box__title {
+  font-weight: 600;
+}
+.el-input__inner:focus,
+.el-textarea__inner:focus {
+  border-color: var(--cn-accent);
+}
+.el-select-dropdown__item.selected {
+  color: var(--cn-accent);
+}
+
+/* 顶栏工具条：一键导出按钮加松绿描边，突出新功能 */
+.toolbarContainer .toolbar .quickExportBtn .icon {
+  border-color: var(--cn-accent);
+  color: var(--cn-accent);
+  background: var(--cn-accent-soft);
+}
+.toolbarContainer .toolbar .quickExportBtn .text {
+  color: var(--cn-accent);
+  font-weight: 600;
+}
