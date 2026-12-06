@@ -1,0 +1,9 @@
+node_modules
+.DS_Store
+dist_electron
+simple-mind-map/dist
+simple-mind-map/types
+utools/dist
+# 构建产物（由 web/ 构建生成，部署时复制，不进仓库）
+dist/
+/index.html
